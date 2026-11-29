@@ -8,10 +8,10 @@ from .models import CarMake, CarModel
 
 
 # CarModelAdmin class
-#class CarModelAdmin(admin.ModelAdmin):
+# class CarModelAdmin(admin.ModelAdmin):
 #    fields = ['pub_date', 'name', 'description']
 #
-#admin.site.register(CarModel, CarModelAdmin)
+# admin.site.register(CarModel, CarModelAdmin)
 
 # CarMakeAdmin class with CarModelInline
 
